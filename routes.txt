@@ -184,8 +184,6 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 51T0048RL4 ,RL4 ,Lleida                                  -Terrassa Estació del Nord               ,2,F7A30D,FFFFFF                                    
 51T0093R11 ,R11 ,Figueres                                -Barcelona-Sants                         ,2,0069AA,FFFFFF                                    
 51T0094R11 ,R11 ,Barcelona-Sants                         -Figueres                                ,2,0069AA,FFFFFF                                    
-51T0095R2  ,R2  ,El Prat de Llobregat                    -Barcelona-Sant Andreu                   ,2,26A741,FFFFFF                                    
-51T0096R2  ,R2  ,Barcelona-Sant Andreu                   -El Prat de Llobregat                    ,2,26A741,FFFFFF                                    
 51T0097R15 ,R15 ,Riba-roja d'Ebre                        -Caspe                                   ,2,978571,FFFFFF                                    
 51T0098R15 ,R15 ,Caspe                                   -Riba-roja d'Ebre                        ,2,978571,FFFFFF                                    
 51T0099RL3 ,RL3 ,Lleida                                  -Cervera                                 ,2,B6AE33,FFFFFF                                    
@@ -222,7 +220,6 @@ route_id,route_short_name,route_long_name,route_type,route_color,route_text_colo
 51T0188R15 ,R15 ,Barcelona-Estació de França             -Flix                                    ,2,978571,FFFFFF                                    
 51T0191R2  ,R2  ,Gavà                                    -Barcelona-Estació de França             ,2,26A741,FFFFFF                                    
 51T0192R2  ,R2  ,Barcelona-Estació de França             -Gavà                                    ,2,26A741,FFFFFF                                    
-51T0193R4  ,R4  ,Vilafranca del Penedès                  -L'Hospitalet de Llobregat               ,2,F7A30D,FFFFFF                                    
 51T0195R13 ,R13 ,La Plana-Picamoixons                    -Lleida                                  ,3,146520,FFFFFF                                    
 51T0196R3  ,R3  ,Granollers-Canovelles                   -Barcelona-Fabra i Puig                  ,3,E54A3C,FFFFFF                                    
 51T0197R3  ,R3  ,La Garriga                              -Vic                                     ,3,E54A3C,FFFFFF                                    
